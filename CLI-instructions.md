@@ -30,6 +30,29 @@ MCS calculation time (ms): 82
 Yielding for each comparison an MCS (in SMARTS format) and the time taken to calculate.  Additional outputs can be calculated per comparison.
 
 
+## CLI options
+
+### Algorithm 
+`-a` - algorithm name.  Defaults to `Depolli_dMCES`, which for calculating the dMCES is the fastest algorithm available.  By contrast, if one wants the cMCES then `fMCS` is the recommended option.  Both of these are fast exact algorithms which when ran to completion are guaranteed to find a maximal solution.  The term "maximal" is chosen here as there can be multiple MCSs for a given comparison, though the "best" one is subjective depending on the use case and is not covered in the scope of this project.
+
+Rarely will one require settings other than these.  However, for reference all options are these:
+
+* CDKMCS,
+* VFLibMCS,
+* MCSPlus,
+* consR_dMCES,
+* BK_dMCES,
+* BK_cMCES,
+* CP_dMCES,
+* RASCAL_dMCES,
+* Depolli_dMCES,
+* kCombu_dMCES,
+* kCombu_cMCES,
+* fMCS
+
+There were options for using the ChemAxon MCS algorithm, though these are currently disabled. 
+
+
 ## Future additions
 
 * Allowing piping of database molecules into the jar
