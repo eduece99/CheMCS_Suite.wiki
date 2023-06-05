@@ -53,6 +53,17 @@ Rarely will one require settings other than these.  However, for reference all o
 There were options for using the ChemAxon MCS algorithm, though these are currently disabled. 
 
 
+### Time Limit
+
+`-t` - Maximum time allocated to a pair of molecules for MCS calculation, in milliseconds.  Defaults to 10 000 ms.
+
+### Help
+
+`-h` - Use to yield condensed instructions for how to use the jar file
+
+
+
+
 ## Future additions
 
 * Allowing piping of database molecules into the jar
