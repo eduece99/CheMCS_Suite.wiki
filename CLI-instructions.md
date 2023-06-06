@@ -84,7 +84,8 @@ A bigger MCS is not always better.  Knowledge of the compounds being compared (e
 
 Consider a more detailed example to show how the constraint works:
 
-![image](https://github.com/eduece99/MCS_Suite/assets/37003581/cef9103d-0595-428d-b5b4-117ef01fbf89)
+![image](https://github.com/eduece99/MCS_Suite/assets/37003581/c8fc928c-31ae-4149-bcb5-82301dc69862)
+
 
 This figure depicts a MCS with no topological constraints.  Between the two molecules, the scarlet bonds correspond to each other within the MCS, as do the red bonds respectively.  In the first molecule, the topological distance between the red and scarlet bonds is 3, whereas in the second it is 1.  Thus, the topological distance difference is 2.  If the distance constraints were less than 2, then these bonds would not be allowed to match in this MCS.  
 
