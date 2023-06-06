@@ -56,6 +56,19 @@ Rarely will one require settings other than these.  However, for reference all o
 There were options for using the ChemAxon MCS algorithm, though these are currently disabled. 
 
 
+### Image Output
+
+`-i` - Image output.  Specify a path to a .png file. This will output a .png file with the rX_dY suffix, where X and Y are the respective indices of the molecules in the reference and database files respectively.   
+
+For example - `java -jar Java_MCS_algorithms-1.0.0-jar-with-dependencies.jar  ../data/input/chembl751606.smi ../data/input/aid466_decoys_5.smi -i ../data/output/chembl751606_aid466_decoys.png `
+
+This option uses CDKDepict to represent the MCS between the pair of molecules, where the edges are highlighted in red like so:
+
+![chembl751606_aid466_decoys_r1_d3](https://github.com/eduece99/MCS_Suite/assets/37003581/71b2944e-cc9d-4bfc-91e0-70bcefcfa389)
+
+
+
+
 ### Time Limit
 
 `-t` - Maximum time allocated to a pair of molecules for MCS calculation, in milliseconds.  Defaults to 10 000 ms.
