@@ -67,6 +67,32 @@ This option uses CDKDepict to represent the MCS between the pair of molecules, w
 ![chembl751606_aid466_decoys_r1_d3](https://github.com/eduece99/MCS_Suite/assets/37003581/71b2944e-cc9d-4bfc-91e0-70bcefcfa389)
 
 
+### Topological Distance Limit
+
+`-d` - maximum number of bonds allowed between two pairs of bonds, between the pair of molecules.  A smaller value will simplify the calculation and yield an MCS which is more relevant for a geometric alignment. For "flexible" molecules (few ring systems and mainly single bonds) this is less appropriate, and less relevant for symmetric molecules which are connected by a flexible core.  
+
+To show an example, consider the example above from the image option output under default settings, with a distance constraint of 2 bonds:
+
+![chembl751606_aid466_decoys_r1_d3](https://github.com/eduece99/MCS_Suite/assets/37003581/71b2944e-cc9d-4bfc-91e0-70bcefcfa389)
+
+On using a constraint of 99 (to yield a non topologically constrained MCS), the result is so:
+
+![chembl751606_aid466_decoys_t99_r1_d3](https://github.com/eduece99/MCS_Suite/assets/37003581/0d3866cf-a69c-43ac-a332-88a51d6aa256)
+
+A bigger MCS is not always better.  Knowledge of the compounds being compared (especially when concerning virtual screening) should be considered.
+
+
+Consider a more detailed example to show how the constraint works:
+
+![image](https://github.com/eduece99/MCS_Suite/assets/37003581/cef9103d-0595-428d-b5b4-117ef01fbf89)
+
+This figure depicts a MCS with no topological constraints.  Between the two molecules, the scarlet bonds correspond to each other within the MCS, as do the red bonds respectively.  In the first molecule, the topological distance between the red and scarlet bonds is 3, whereas in the second it is 1.  Thus, the topological distance difference is 2.  If the distance constraints were less than 2, then these bonds would not be allowed to match in this MCS.  
+
+With the same molecules, here is an MCS with a topological distance difference constraint of 0:
+
+![image](https://github.com/eduece99/MCS_Suite/assets/37003581/d2a023d3-3486-4263-a261-958081ced15d)
+  
+
 
 
 ### Time Limit
