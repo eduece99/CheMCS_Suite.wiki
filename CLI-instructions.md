@@ -7,13 +7,16 @@ The CLI jar (Command Line Interface) is intended to be used to cross-compare two
 
 ## Example
 
-Navigate to the directory where the jar file in question has been created (via Maven)
+Navigate to the directory where the jar file in question has been created (via Maven) and execute
 
 ```
 java -jar Java_MCS_algorithms-1.0.0-jar-with-dependencies.jar  reference_molecules_file database_molecules_file 
 ```
 
-Produces an about which looks like
+Where the molecule files are either .smi (SMILES) or .sdf formats.
+
+
+This produces an about which looks like
 
 ```
 C(Cc)NC.N(C)CC.cn[c][c]n
