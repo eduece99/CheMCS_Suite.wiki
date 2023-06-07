@@ -112,3 +112,5 @@ With the same molecules, here is an MCS with a topological distance difference c
 * Allowing piping of database molecules into the jar
 * direct input of SMILES as opposed to just files
 * tabular formatting of results
+* Threading support
+* Similarity coefficients
