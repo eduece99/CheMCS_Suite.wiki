@@ -1,4 +1,4 @@
-Welcome to the CheMCS Suite wiki!
+Welcome to the CheMCS Suite wiki, describing a fast Maximum Common Structure calculation tool for molecules.
 
 Please see usage pages, for information on how to use (tutorials/examples)
 
