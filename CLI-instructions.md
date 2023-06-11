@@ -5,6 +5,15 @@ Seeing as not everyone would wish to use the source code, an executable jar was 
 The CLI jar (Command Line Interface) is intended to be used to cross-compare two files - "reference" and "database" molecules.   
 
 
+## Installation
+
+Easiest thing to do is to download a .jar file release and execute it via the command line/shell.  Releases are here:
+
+https://github.com/eduece99/CheMCS_Suite/releases/tag/CLI
+
+Alternatively you can compile from the source.  The project was built in maven, which is recommended to make building easier and to manage dependencies.
+
+
 ## Example
 
 Navigate to the directory where the jar file in question has been created (via Maven) and execute
