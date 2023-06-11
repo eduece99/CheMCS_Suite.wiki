@@ -86,7 +86,7 @@ Consider a more detailed example to show how the constraint works:
 
 <!-- ![image](https://github.com/eduece99/MCS_Suite/assets/37003581/c8fc928c-31ae-4149-bcb5-82301dc69862) -->
 
-![image](https://github.com/eduece99/CheMCS_Suite/assets/37003581/db2cef74-2d80-483f-84e4-cedcaea6f7a1)
+![image](https://github.com/eduece99/CheMCS_Suite/assets/37003581/421e4762-2927-4f35-afaa-a152326f4b38)
 
 
 This figure depicts a MCS with no topological constraints.  Between the two molecules, the scarlet bonds correspond to each other within the MCS, as do the red bonds respectively.  In the first molecule, the topological distance between the red and scarlet bonds is 3, whereas in the second it is 1.  Thus, the topological distance difference is 2.  If the distance constraints were less than 2, then these bonds would not be allowed to match in this MCS.  
