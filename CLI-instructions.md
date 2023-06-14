@@ -126,3 +126,4 @@ With the same molecules, here is an MCS with a topological distance difference c
 * tabular formatting of results
 * Threading support
 * Similarity coefficients
+* GUI to display MCS across multiple compounds
