@@ -18,6 +18,11 @@ For image output, all the MCS pairs computed are outputted as one image, in cont
 Table output exports all pairwise comparisons in a comma separated value format (CSV).  Reference and Database molecule names (if provided) are exported, along with MCS SMARTS and a series of similarity and MCS statistics.
 
 
+### MCS Settings
+
+Please read the CLI instructions for more detailed information.
+
+
 ## Limitations
 
 * Not currently parallel process-compatible
