@@ -25,6 +25,7 @@ Please read the CLI instructions for more detailed information.
 
 ## Limitations
 
+* Windows Look and Feel currently defaults to Java Metal
 * Not currently parallel process-compatible
 * Capped at 5 reference molecules, and 100 database molecules, though these can of course be changed in the source code.   
 * Only comma-separated tabular outputs are currently supported, not .xls or other spreadsheet formats
